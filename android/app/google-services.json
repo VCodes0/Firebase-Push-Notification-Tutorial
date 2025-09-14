@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264380793788",
+    "project_id": "flutter-push-notificatio-66c7f",
+    "storage_bucket": "flutter-push-notificatio-66c7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264380793788:android:7bc9c3168f5304059da1b9",
+        "android_client_info": {
+          "package_name": "com.example.f_msg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwdwIbnN8nTFLpqBQ_kuJzAS-fQgJdqX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+name: f_msg
+description: "A new Flutter project."
+publish_to: 'none'
+Version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.1.0
+  firebase_messaging: ^16.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application,
+  assets:
+    - assets/
